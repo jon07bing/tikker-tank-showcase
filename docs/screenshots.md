@@ -50,6 +50,36 @@ A historical visual study of a Heavy-class protective effect in a snowy setting.
 
 ![Heavy armor visual study](../screenshots/08-heavy-armor-study.png)
 
+## Snow Fortress HUD & combat capture
+
+An in-engine development capture showing the Snow Fortress central objective, Ghost Glass mobile touch-control HUD, minimap, and Heavy protective shield effects.
+
+![Snow Fortress HUD and combat capture](../screenshots/09-snow-fortress-hud-capture.jpg)
+
+## Snow Fortress objective overview
+
+An in-engine wide view of Snow Fortress showing both teams contesting the central objective.
+
+![Snow Fortress objective overview](../screenshots/10-snow-fortress-objective.jpg)
+
+## Tech Tank Swarm Protocol
+
+An in-engine development capture of Tech Tank interceptor jets engaging an opposing Heavy vehicle.
+
+![Tech Tank Swarm Protocol](../screenshots/11-tech-swarm-protocol.jpg)
+
+## Heavy Overdrive Fortress
+
+An in-engine development capture of Heavy's Ironclad Overdrive Fortress armor and dual side-cannon deployment.
+
+![Heavy Overdrive Fortress](../screenshots/12-heavy-overdrive-fortress.jpg)
+
+## Heavy Juggernaut Rage
+
+An in-engine development capture of Heavy's 5-stack Juggernaut Rage vents and illuminated cannon bands.
+
+![Heavy Juggernaut Rage](../screenshots/13-heavy-juggernaut-rage.jpg)
+
 For the current source-level gameplay overview, see [in-game details](gameplay.md).
 
 The gallery is for visual demonstration only. The static map-selection preview is a selected product-display image; reusable meshes, textures, audio, source files and asset bundles are not distributed.

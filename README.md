@@ -20,26 +20,51 @@ Tikker Tank combines approachable mobile controls, distinct vehicle roles, team-
 
 ## Featured map: Snow Fortress
 
-![Snow Fortress in-game map selection preview](screenshots/07-snow-fortress-map-preview.png)
+![Snow Fortress in-engine combat and HUD capture](screenshots/09-snow-fortress-hud-capture.jpg)
 
-*Existing map-selection preview, not a live match screenshot.* Two teams contest control of the central objective, combining frontline defense, flanking and support.
+*In-engine development capture showing the Snow Fortress central objective, Ghost Glass touch-control HUD, and Heavy protective shield effects. This is a staged development capture, not a recorded live match from a released build.*
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="screenshots/10-snow-fortress-objective.jpg" alt="Snow Fortress arena overview" width="100%" /><br />
+      <sub><strong>Snow Fortress</strong> — Central objective & opposing teams</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="screenshots/11-tech-swarm-protocol.jpg" alt="Tech Tank Swarm Protocol" width="100%" /><br />
+      <sub><strong>Swarm Protocol</strong> — Tech Tank interceptor jets</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="screenshots/12-heavy-overdrive-fortress.jpg" alt="Heavy Overdrive Fortress" width="100%" /><br />
+      <sub><strong>Overdrive Fortress</strong> — Heavy transformation preview</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="screenshots/13-heavy-juggernaut-rage.jpg" alt="Heavy Juggernaut Rage" width="100%" /><br />
+      <sub><strong>Juggernaut Rage</strong> — Heavy full-stack visual effects</sub>
+    </td>
+  </tr>
+</table>
+
+*All four images above are in-engine development captures illustrating vehicles, abilities, and arena visuals.*
 
 [Explore in-game details, classes, skills and maps](docs/gameplay.md).
 
 ## Development status
 
-Development source snapshot: **December 23, 2026 — v0.15.54 (development branch)**. The source and recorded editor checks have been reviewed; this version has no recorded APK build, installation, gameplay or local multiplayer acceptance test. The previous development build, v0.15.53, is recorded as built, verified and installed on an Android device. Installation does not establish play-testing. This is not a store release.
+Development snapshot: **December 25, 2026 — v0.15.54**. The `v0.15.54` development APK has been built, verified, and installed on a development Android device; live gameplay and two-device local Wi-Fi acceptance testing are still pending. Installation does not establish play-testing. This is not a store release.
 
 | Capability | Reviewed implementation |
 | --- | --- |
 | Tank movement, aiming, combat and feedback | Present |
 | Four-class roster and in-match progression | Present |
 | Team battle and AI opponents | Present |
-| Snow Fortress objective control and announcements | Present in development source |
+| Snow Fortress objective control and announcements | Present |
 | Co-op survival and enemy progression | Present; refinement ongoing |
-| Shared-Wi-Fi hosting and game discovery | Present; latest-build multiplayer acceptance not independently verified |
+| Shared-Wi-Fi hosting and game discovery | Present; latest-build multiplayer acceptance pending |
 | Dedicated practice environment | Present |
-| Android build and development validation tooling | Prior build verification recorded; latest source awaits build and device validation |
+| Android build and development validation tooling | v0.15.54 APK built, verified and installed; live play-testing pending |
 
 **Present** means the capability exists in the reviewed source or is supported by the development record. It is not a guarantee of final balance, production readiness or successful operation on every device.
 
